@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T04:36:59.746527+00:00",
+  "generated_at": "2026-12-13T03:23:03.705925+00:00",
   "items": [
     {
       "id": "c3fd1eb128b5578024d51abd36224f36c5517597",
@@ -110,6 +110,50 @@
       "region": "North America",
       "country": "US",
       "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "eb9f99f2e292be02958b8208b61e98ab9269dab7",
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "url": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "published": "2026-12-12T11:48:35+00:00",
+      "summary": "A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday.\n\nIt affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhB0c1n3jza7Gj12G5r3LvSPBre5oa2CVFKTGzkEe7tDQuS7UsL5MNZgBqtm8NO4sOHS2X7QEF-Qm7SxsLS3rnVnHaMKzKS48C5kWrVzbWetJiVyBmlIFJayWiK_VeaZphL7jfJ7UOKjRq3yg3WCiSqNaO8SZpqlAQZx9je-q9eD2BvfVhroKo8i7t3DB3o/s1600/leger.png"
+    },
+    {
+      "id": "9fa4544099130afd168710ed3c2be51dcabfa2a2",
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "url": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "published": "2026-12-12T10:53:27+00:00",
+      "summary": "A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly.\n\nHCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjIWHRolW6VYP-ASE7_1pX5zTQyBV2aJUtmoYZudzBBODqG1Y9Bk53Z23jiwKmXiP9UN_Ax_Lj6Ip1268nELmrbKNtWurMzW-TDS97NdfVciOVgIMYvqeRBZM7h_WwUT-37iZr1d5Ewozw7zQqvUeGQUTKvfbZwmqPopbnog7m-RzCtJHLFVpQ2K-i-T3Y/s1600/hash-corp.jpg"
+    },
+    {
+      "id": "a998381d83f78eed8bc15f0ea7a99199fafcb83c",
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "url": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "published": "2026-12-12T10:10:06+00:00",
+      "summary": "Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday.\n\nOn one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAszTB_IqzyfMVgHSOlR9ygU44T0cVQF1FfTxlisII3cdR5HBN9_Z5QY9FpRA5ZWKotKLXSbv4ewWiXE94ImiI6sTtQEfjCRtplDfMU8vNymWidJHN5xhD3lJe_DYQaDfd6i3PWbZNrAWr1AP128T_7aBoQNK8DuKN_MjgfQbsmdqKDlTjNGZc-VDEqGM/s1600/artex-iis.jpg"
+    },
+    {
+      "id": "d304b035c868e58df4680c615280a594ef42a51f",
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "url": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "published": "2026-12-12T09:44:28+00:00",
+      "summary": "Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday.\n\nBecause the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file.\n\nThe company's threat",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjPT7k8yS5OMgvCluVBPZJyngig97R_Z7IQBp7TV4i8pq1LoHTn9Sst6xjhFaZ8lqbCwiy8Ah3qoGB6RgSa-x1-clzr2LQXrRvuyBncnhVIGZ0d7aS0-oGKa3IVGI2zo4astoLdbOk1Zx7yaiwvm0gNmrZ7zG_ufNNT1HyhwNvRzAKBI29Y8UBOmruDiJA/s1600/windows-csharp.jpg"
     },
     {
       "id": "ebb69547bdd2af6d48d924097013f4c21fcbc1a5",
@@ -616,50 +660,6 @@
       "region": "North America",
       "country": "US",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg"
-    },
-    {
-      "id": "96c0b2e9bea558cc45db3edb87911b757eef5438",
-      "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
-      "url": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "published": "2026-12-07T12:56:26+00:00",
-      "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network.\n\nThe vulnerability, tracked as CVE-2026-125690, carries a CVSS score of 10.0, indicating maximum severity.\n\n\"Successful exploitation could allow an attacker to execute code on affected devices over a network.",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhnxxdw3ZtRqpIRCrSVNM6Gq89hr9N6HlKne8Us2UtrXW3tdLr3QvloJ6LRWFztfSa8P-asVjvVnGHUcjASK9QVridSGldTi5i6zITIEG0IzRU3kmUmSAdzFXauqi_RYWN1zpxko2cMb7o2302fbSHeJp7SCV_mpDZqo2nU3gqBzSwakvHcR_ya2_zgzdKN/s1600/teamviewer.png"
-    },
-    {
-      "id": "ec95402e44e0fdfc019be2f851914f40ea8b9d6a",
-      "title": "Poland\u2019s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
-      "url": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
-      "published": "2026-12-07T11:39:40+00:00",
-      "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family.\n\n\"Poland was ruled for years by an organized criminal group,\" Tusk wrote in an X post, referring to the Law and Justice (",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhCIbQrnxPMbVpUCRJtTx5XC1DQX3pbfh22jXqOiLVomD-1nvl6fwVjv_pxjnHzR635ZDS0LxFa947XyvW67cce8MelPRdpzOAqYYuP23VGgCM6pATplgD0s815FDZoUFEGjbaGHxDkZ_I5_kS-P6BYpohyBhFgyOYdOXDX4dkKGFb2fsx0pKEgYj_6w0jj/s1600/nso-group.jpg"
-    },
-    {
-      "id": "a4330164b88186ce7677ba9ec38e873864333a4e",
-      "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
-      "url": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
-      "published": "2026-12-07T08:28:10+00:00",
-      "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) targeting various organizations in Pakistan, China, and Sri Lanka.\n\nTargets of the spear-phishing attacks primarily include government entities, telecommunications",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEghuJ3_xcf3JYVrqvVeZqgForrAV6X3qySPWBEL3Co1WYf1WlVqkqjddhLZGiao2QJxMgHVtKyoRpckZfXDGB2Yo3j8u0PXmJ5eKQ71CnGbmW7L0UA5E_wq6o06ByIbAHkU0ikGZIJSCWsSnTQ8O8xUNxR7DJw6_uTJ0DXtp1Mm4MfoGC-b9e5sW_EJbhBm/s1600/badnews.png"
-    },
-    {
-      "id": "21cec637880ad0d79f34c7436713adb16edbca9e",
-      "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
-      "url": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "published": "2026-12-07T06:16:21+00:00",
-      "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday.\n\nA specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met.\n\nThe flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg_Eq9Ew2YqiEzlAQzBjw3HO7SngSnxPAorkq_1QmyCzeZ3hMCAQ-OLRPRfkEBQ2nInb_IBXk58jNLTlW5Pf9r0APVnU2YOMQQcAf9RfGzntBrvf0aNw7fzsH1gSQxgpe41-bjtN1dcrSCugj9iFVICrl5PiGpsgYW0LH7kEyTjIisL9fPxy5IwrsLUjiE/s1600/ms-0day.jpg"
     },
     {
       "id": "7576f24162a6100344d4a04d06a7f10121e34b53",
@@ -1817,6 +1817,17 @@
       "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
     },
     {
+      "id": "0bfc6bbd43947e5fbecd7c9d84f6c4b8b8cbf0f9",
+      "title": "AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million",
+      "url": "https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/",
+      "published": "2026-12-12T10:06:50+00:00",
+      "summary": "<p>The code-hosting platform has paid over $967,000 in bug bounty rewards since the beginning of the year.</p>\n<p>The post <a href=\"https://www.securityweek.com/ai-assisted-hunting-pushes-github-bug-bounty-payouts-near-1-million/\">AI-Assisted Hunting Pushes GitHub Bug Bounty Payouts Near $1 Million</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "source": "SecurityWeek",
+      "region": "Global",
+      "country": "GL",
+      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
       "id": "4a02f970000f6943dfcd73a021733c5a3b5cdbe9",
       "title": "In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban",
       "url": "https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/",
@@ -1910,17 +1921,6 @@
       "url": "https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/",
       "published": "2026-12-11T08:56:38+00:00",
       "summary": "<p>There are more than 2 million internet-accessible IIS servers and approximately 17.8 million IIS web properties.</p>\n<p>The post <a href=\"https://www.securityweek.com/microsoft-ships-out-of-band-fix-for-another-exploited-iis-flaw/\">Microsoft Ships Out-of-Band Fix for Another Exploited IIS Flaw</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "source": "SecurityWeek",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "3ca338a17dbacf65fa87c36c2ba0f1c9325a6234",
-      "title": "Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says",
-      "url": "https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/",
-      "published": "2026-12-11T08:15:39+00:00",
-      "summary": "<p>The information of White House personnel, federal judges and congressional staff was compromised.</p>\n<p>The post <a href=\"https://www.securityweek.com/hack-of-fbi-jobs-portal-compromised-personal-information-on-at-least-100000-people-lawmaker-says/\">Hack of FBI Jobs Portal Compromised Personal Information on at Least 100,000 People, Lawmaker Says</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
       "source": "SecurityWeek",
       "region": "Global",
       "country": "GL",
