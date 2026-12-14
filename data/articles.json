@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T03:23:03.705925+00:00",
+  "generated_at": "2026-12-14T02:43:10.486054+00:00",
   "items": [
     {
       "id": "c3fd1eb128b5578024d51abd36224f36c5517597",
@@ -110,6 +110,17 @@
       "region": "North America",
       "country": "US",
       "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "56a924eb7a65c88e33e1ce330e4c8f9a46d4987e",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+      "url": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "published": "2026-12-13T06:14:43+00:00",
+      "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target&nbsp; Tibetan organizations with an aim to deliver the Sliver implant.\n\nThe targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland,",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPC6u4vOwsk9BhT2hvoh4709QHIc6_3io-JyRkAC2jgL2SgbXHGyzpOmmYV9e674P6GvMgKS5hY5bG3_j0TQkniuNxtSRUXvAMao0lLf_cYgRsVPU2Es62YgvqTdPO-F03UBXqmROOOHXo1XstJC5rznpR4U2B3Yg6gBGUWnJGakuu_8ExGgSOJczbMMdJ/s1600/chinese-nepal.jpg"
     },
     {
       "id": "eb9f99f2e292be02958b8208b61e98ab9269dab7",
@@ -651,17 +662,6 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh242AdwWgCyamvgzeWG8k3Zhyphenhyphen7HU2BurN41I7C9TJiPyMLqlZFIo86vy-zNkYl_pFmctSaVnYrTKRmDCFFabXIIzcT3ViYU08YIrn_kySpatDIw9vF5bTwtXx48ziLoOsi-YOAN53p3EXGxNAZB7M26mlyvucQ3ye_3DpXhUniLh2UfeQ-owQ4w91DaazP/s1600/cyberrecap.jpg"
     },
     {
-      "id": "138887a2efe225e62155abe502551e83e084fd07",
-      "title": "The Detection Gap AI-driven Attackers Are Exploiting\u2014And How to Close It",
-      "url": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
-      "published": "2026-12-07T13:44:30+00:00",
-      "summary": "Attackers using AI only have to change one thing to beat a single-stage detection.\n\nAn AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh0PyV8CzHCdsTgltTbFWUYy01XEdrjljyPdYeJQG8BVv2ZnEBkn85mWzNSj3eOiq0drLMAa7mn_saamUunocuEqTAhtDZJf8T1MTDHz2XRno3WZDXUk4n7QiMU3fKb8Sseuimm9sPIEw0nT1Qpidicy0zBCjuNb0Z90PESxgXpal7WLoqehyajexZsQps/s1600/core.jpg"
-    },
-    {
       "id": "7576f24162a6100344d4a04d06a7f10121e34b53",
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
       "url": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
@@ -688,7 +688,7 @@
       "title": "GitHub Tightens Security For Development Workflows, But Threats Persist",
       "url": "https://www.darkreading.com/application-security/github-tightens-development-workflows-threats-persist",
       "published": "2026-12-11T18:24:17+00:00",
-      "summary": "Last week, GitHub closed one oft-exploited loophole in the workflow for public software repositories, but many still remain, say experts.",
+      "summary": "GitHub closes one oft-exploited loophole in the workflow for public software repositories, but many still remain, experts say.",
       "source": "DarkReading",
       "region": "North America",
       "country": "US",
@@ -930,7 +930,7 @@
       "title": "A Security Skeptic's Guide to Frontier Model Speculation",
       "url": "https://www.darkreading.com/cyber-risk/security-skeptic-guide-frontier-model-speculation",
       "published": "2026-12-04T18:15:04+00:00",
-      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models: More issues will surface, but don't panic.",
+      "summary": "A balanced look at some of the biggest cyber claims about the latest artificial intelligence models. More issues will surface, but don't panic.",
       "source": "DarkReading",
       "region": "North America",
       "country": "US",
@@ -1092,10 +1092,10 @@
     },
     {
       "id": "ef90db223412a48c19ab44e8a31ac966dc09b167",
-      "title": "ArtexPot Looks to Turn Tables on AI Pen Testing Tool",
+      "title": "ArtexPot Looks to Turn Tables on AI Pen-Testing Tool",
       "url": "https://www.darkreading.com/cybersecurity-operations/artexpot-turns-tables-ai-pen-testing-tool",
       "published": "2026-12-01T21:09:18+00:00",
-      "summary": "Researchers developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
+      "summary": "Researchers have developed a new honeypot system designed to hijack malicious Artex agents from inside their own containers.",
       "source": "DarkReading",
       "region": "North America",
       "country": "US",
@@ -1210,6 +1210,17 @@
       "region": "North America",
       "country": "US",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62eb1a39d76dff3b/6b06d44d51725d29015e8423/Gorodenkoff-developer-coding-shutterstock.png?width=720&quality=80&disable=upscale"
+    },
+    {
+      "id": "81d6ea07747ea20dd6e84f9783c94a18f6f785b2",
+      "title": "Australian supermarket Woolworths using \u2018manual procedures\u2019 to get food into stores after cyberattacks",
+      "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
+      "published": "2026-12-14T01:08:39+00:00",
+      "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
+      "source": "The Register \u2013 Security",
+      "region": "Europe",
+      "country": "UK",
+      "image": "https://image.theregister.com/?imageId=5316296&width=800"
     },
     {
       "id": "cc911b581f27512f6d0b374bf98e903876ca3b24",
@@ -1749,72 +1760,6 @@
       "region": "Europe",
       "country": "UK",
       "image": "https://image.theregister.com/?imageId=226933&width=800"
-    },
-    {
-      "id": "a442a697928faf5d77669465bd431ffe378fadd4",
-      "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
-      "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
-      "published": "2026-12-02T21:28:00+00:00",
-      "summary": "And seven other orgs likely fell victim to similar attacks, too",
-      "source": "The Register \u2013 Security",
-      "region": "Europe",
-      "country": "UK",
-      "image": "https://image.theregister.com/?imageId=5298454&width=800"
-    },
-    {
-      "id": "54802469835836f7888a8221b8cd173d507bcdc1",
-      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
-      "url": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "published": "2026-12-11T13:07:34+00:00",
-      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currently transitioning to a new brand name \"Enigmoss\" -- has adopted a botnet-like infrastructure that can rapidly swap in a new customer-facing storefront and brand if the exchange's domains are seized or sanctioned.",
-      "source": "Krebs on Security",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "a1a2256693cab4e74991b5646423dbcbcf0fa640",
-      "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
-      "url": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
-      "published": "2026-12-09T00:42:14+00:00",
-      "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read or send email from vulnerable Exchange Server mailboxes.",
-      "source": "Krebs on Security",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "90ac76e5f96e3e84dc3ec47c1c87a5b8e3449ddb",
-      "title": "Lawmakers Probe Data Security at ID Verification Firms",
-      "url": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
-      "published": "2026-12-02T15:17:48+00:00",
-      "summary": "Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada. Meanwhile, a study examining more than two dozen vendors in the ID verification kiosk market finds many do not publish information about their image handling and retention policies, and that these decisions are often left up to commercial customers and system integrators.",
-      "source": "Krebs on Security",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "93138fbb4db250e2f971440df834d5bcb0c62785",
-      "title": "CTO of \u2018RansomwareHelp\u2019 Indicted for Wire Fraud",
-      "url": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "published": "2026-11-21T00:36:39+00:00",
-      "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
-      "source": "Krebs on Security",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "c5599644421883df76515a3f1b22650dce0b2d79",
-      "title": "Attackers Used Optimizely to A/B Test Malware on Top Websites",
-      "url": "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "published": "2026-11-18T02:52:04+00:00",
-      "summary": "At least 178 top web destinations unwittingly served a variety of malware exploits against visitors over the past 24 hours thanks to a security vulnerability involving Optimizely, a company that helps websites customize user experiences and test out new features. Experts say the incident, which saw data-stealing malicious software silently injected into sites like the BBC, CNN,\u00a0Equifax, Ledger and Zoom, was exacerbated by the reality that few popular websites enforce strict rules on the sources of third-party content.",
-      "source": "Krebs on Security",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
     },
     {
       "id": "0bfc6bbd43947e5fbecd7c9d84f6c4b8b8cbf0f9",
