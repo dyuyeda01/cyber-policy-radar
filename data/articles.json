@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T16:58:15.546408+00:00",
+  "generated_at": "2026-12-19T02:48:45.623156+00:00",
   "items": [
     {
       "id": "a514b642e5328c7c747649dda1edfd5f829e8e3a",
@@ -110,6 +110,28 @@
       "region": "North America",
       "country": "US",
       "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "3f7cfb7c7d371236277dbea9f91624c176076197",
+      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks",
+      "url": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
+      "published": "2026-12-18T17:45:31+00:00",
+      "summary": "ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.\n\n\"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgP4onPvPKbVn75Lyv9xAyoRqoyUyKE6xdLH4Lx0iK6JUzKbQPzZ78oueCtxMJ2yvlyy842D908kIuE0rPmD2SLaE4DLKkDtTWvNLGVSG9Z_zhkX5teQq100RGlgnRjejw8CHCTu77ja7PLtURU3ITWdV8_GxLNxsngiyY4NwxPOkm8F5IaO4c0Ijms2-9e/s1600/click.jpg"
+    },
+    {
+      "id": "76687b0fff96a88735dbd1cea15cc4648d1c0e20",
+      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "published": "2026-12-18T17:44:35+00:00",
+      "summary": "Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.\n\nThe list of exploited vulnerabilities is below -\n\n\n  CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj1wku4uNlSdnjq802iR4T3QdaAru5PmduLCEgUYmxhhNXPIV-NMkn_loBn6_eCiBoBNgHJDEpZBBZTE7q80-bb9FnS2lrmR4OWvqwlbsPby4TwSbrDh03uUB20H7Y0nnktCnF0qSkGb1-DKh6rElIK4lEBAsXfrbYjjPQcgRwvPiQ0S_IYrY84h875t1mG/s1600/colab.jpg"
     },
     {
       "id": "3ae866dfddc080fb02529b96941378c2a7803b02",
@@ -640,26 +662,26 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg"
     },
     {
-      "id": "2e4e0e7733c5d12ff30b504dae5d56e2bd015207",
-      "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-      "url": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-      "published": "2026-12-14T13:16:33+00:00",
-      "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Reports reported today.\n\nThe company confirms it worked with Intellexa and says it stopped after learning of U.S. Treasury sanctions on Intellexa, the first of",
-      "source": "The Hacker News",
+      "id": "7174ad189a4027ebfa3eeb2a45cca4a294cf5ea9",
+      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
+      "published": "2026-12-18T21:36:22+00:00",
+      "summary": "Governments are warning that major attacks on critical infrastructure targets like Poland's will grow more and more common in the AI era.",
+      "source": "DarkReading",
       "region": "North America",
       "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgS7yDrgXqeIu1V0SougaXbCEu7-4F2Qo0QGXsQNiUETWg-uBrfQoaGGdhHYBi6UMwTmryk6w-IyUIm3G31LWMSJrE-oWSFF4uzNAecFL_6ismQlrMNLm3qmJkgJET_8xzVJyKg68xhLySfhApCKcWGJvdJd4XqY6-aC1KawAri1JJhGfW5as3_KKZOqI8/s1600/iphone-hacking.jpg"
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf4b910c61c5a9c1b/6b2594d80de2d71fd94755cc/Orlen-tupungato-Getty.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "id": "44d4ce5377d12013f6a0c3213cbad08d1c324809",
-      "title": "Zotero MCP Server Release Hijacked to Deliver Malware for Windows and macOS",
-      "url": "https://thehackernews.com/2026/12/official-zotero-mcp-server-release.html",
-      "published": "2026-12-14T13:16:08+00:00",
-      "summary": "Threat actors compromised \"zotero-mcp-server,\" a Python package used for connecting artificial intelligence (AI) assistants to Zotero, to deliver a malware loader targeting Windows and macOS systems.\n\n\"Zotero-mcp-server\" is a Python package that allows AI assistants to directly interact with Zotero, a reference management application designed for collecting, organizing, and citing research",
-      "source": "The Hacker News",
+      "id": "60eaf6ccf8c83ea71d00ee02db1108901f794776",
+      "title": "Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack",
+      "url": "https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack",
+      "published": "2026-12-18T18:38:26+00:00",
+      "summary": "Organizations need to patch or replace their edge devices quickly to protect against exploitation of the bugs, now listed in CISA's Known Exploited Vulnerabilities catalog.",
+      "source": "DarkReading",
       "region": "North America",
       "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUQzeLXjj09vZGu-27pFPB8Epa2JaIeplYofMSTlQqVFEmmkC7h_KjMmqOIrl6rLF-qw-TEwKL__K-0eJJX79r3OyaiStqP3yecVlIeYbWDrhTVbcuWBt6VwFoTETmDhFF4jk1_tvKysEal9pSlKwjVhYnQjJMbStzV-BkyBvZSe_EJp1sd40ydiVmN8vi/s1600/zzz.jpg"
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltf5004f9252f1e292/6b256e54f200c919803a77de/peeking_over_the_edge_of_a_cliff-DNY59-GettyImages-158759380.jpg?width=720&quality=80&disable=upscale"
     },
     {
       "id": "6538180a1b239eaba811cb09a1fb27eaa2d78164",
@@ -684,9 +706,9 @@
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt6c7a6b84a07d04bc/6b241ed0a26b6ca9368f4b2c/small-business-computer-SaiArLawKa2-shutterstock.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "id": "85e5cc2b88fd826fe33009ecfb477dd1533a58fd",
+      "id": "3818f5121552a717bd968c71618408fabf7e40bd",
       "title": "LG \uc870\uc0ac\ub85c \uc778\ud574 \ud55c\uad6d\uc758 \uc0b0\uc5c5 \uc0ac\uc774\ubc84 \ubc29\uc5b4 \uccb4\uacc4\uac00 \uba74\ubc00\ud788 \uac80\ud1a0\ub418\uace0 \uc788\ub2e4",
-      "url": "https://www.darkreading.com/cyberattacks-data-breaches//lg-probe-south-korea-industrial-cyber-defenses-korean",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/lg-probe-south-korea-industrial-cyber-defenses-korean",
       "published": "2026-12-17T22:55:02+00:00",
       "summary": "\ud55c\uad6d\uc758 LG \uacc4\uc5f4\uc0ac\ub97c \uaca8\ub0e5\ud55c \uc138 \uac74\uc758 \uc0ac\uc774\ubc84 \uacf5\uaca9\uc774 \ubc1c\uc0dd\ud574 15\uac1c \ubc30\ud130\ub9ac \uacf5\uc7a5\uc774 \uac00\ub3d9\uc744 \uc911\ub2e8\ud588\uc73c\uba70, \uc774\uc5d0 \ub530\ub77c \uc815\ubd80\uc640 \uc218\uc0ac \ub2f9\uad6d\uc774 \uc218\uc0ac\uc5d0 \ucc29\uc218\ud588\ub2e4.",
       "source": "DarkReading",
@@ -1190,26 +1212,15 @@
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb0f38534a7fbde65/6b09fb329a352d89bff89079/industrial-water-system-Contributor_4045-shutterstock.jpg?width=720&quality=80&disable=upscale"
     },
     {
-      "id": "ef77bd9e0205538a0bd6f2db8239d11f73eca2a7",
-      "title": "Game Consoles, Smartwatches Lurk on Critical Networks",
-      "url": "https://www.darkreading.com/ics-ot-security/game-consoles-smartwatches-critical-networks",
-      "published": "2026-12-03T22:27:31+00:00",
-      "summary": "A new study found tens of thousands of consumer devices on OT and healthcare networks, creating potential entry points for attackers.",
-      "source": "DarkReading",
-      "region": "North America",
-      "country": "US",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt45b48c80b89cdea8/6b11d34784aab383e2fc07d3/gaming_issaro_prakalung_shutterstock.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "id": "fd6efd20b3ef8b57072b419bf569ad5f884bfd6a",
-      "title": "AWS Announces New Continuum Capabilities to Boost AI Security",
-      "url": "https://www.darkreading.com/cloud-security/aws-ai-agent-security-features-re-invent",
-      "published": "2026-12-03T21:47:22+00:00",
-      "summary": "At AWS Re:Invent, Amazon Web Services unveiled security features previously available only to organizations in Glasswing or Daybreak, making them accessible to enterprises.",
-      "source": "DarkReading",
-      "region": "North America",
-      "country": "US",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt0ad606d551f8c860/6894e4130a8f4f54e601d5dc/aws_CynthiaLee_Alamy.jpg?width=720&quality=80&disable=upscale"
+      "id": "f134227ad177a75e6b0cf6afac3189035f9aa1c2",
+      "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
+      "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
+      "published": "2026-12-18T18:06:04+00:00",
+      "summary": "Around 240 allegedly used their clearances for government work, including 180 working for the Pentagon",
+      "source": "The Register \u2013 Security",
+      "region": "Europe",
+      "country": "UK",
+      "image": "https://image.theregister.com/?imageId=229535&width=800"
     },
     {
       "id": "73562f1d93a25fb8095f586925234776d18ae591",
@@ -1249,7 +1260,7 @@
       "title": "Three critical VMware vulns allow attackers to execute code on the host",
       "url": "https://www.theregister.com/virtualization/2026/12/18/three-critical-vmware-vulns-allow-attackers-to-execute-code-on-the-host/5317592",
       "published": "2026-12-18T06:11:16+00:00",
-      "summary": "One\u2019s a VM escape made possibly by a virtual SVGA device",
+      "summary": "One\u2019s a VM escape made possible by a virtual SVGA device",
       "source": "The Register \u2013 Security",
       "region": "Europe",
       "country": "UK",
@@ -1749,17 +1760,6 @@
       "region": "Europe",
       "country": "UK",
       "image": "https://image.theregister.com/?imageId=253170&width=800"
-    },
-    {
-      "id": "aba20bd7f3d3aa351fbf418b1314f98307a7b4b8",
-      "title": "GAIA-X needs a product, a price, and a support desk. Fast",
-      "url": "https://www.theregister.com/databases/2026/12/11/gaia-x-needs-a-product-a-price-and-a-support-desk-fast/5315692",
-      "published": "2026-12-11T10:15:00+00:00",
-      "summary": "Europe's digital sovereignty project spent years on architecture, forgot to make it easy for small suppliers, and now has 12 months to prove it can pay its way",
-      "source": "The Register \u2013 Security",
-      "region": "Europe",
-      "country": "UK",
-      "image": "https://image.theregister.com/?imageId=5308746&width=800"
     },
     {
       "id": "8d286c5d2a39445bcab46f505a86fb94b0ec46a0",
