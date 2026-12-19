@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T02:48:45.623156+00:00",
+  "generated_at": "2026-12-19T16:06:12.554542+00:00",
   "items": [
     {
       "id": "a514b642e5328c7c747649dda1edfd5f829e8e3a",
@@ -110,6 +110,39 @@
       "region": "North America",
       "country": "US",
       "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "a325a7c33da245ba81201847069f17c97daa544c",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
+      "url": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
+      "published": "2026-12-19T07:23:54+00:00",
+      "summary": "A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday.\n\nThe result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off.\n\nA kernel fix has been available since October. Horn ran the test on a modified kernel that widened the",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg1-f8jWAlpgO2yNXevoT48AZpPpg7bi8Ti4mrMpa2JB_amf2oHKqPnXxrIqvlLFe_5DtLWhTMKGJ5BGCsPyjvFcpax21IpFf5Yk4l3sA3ahcu7uo1AGapPjoVDmg2fpi1bg-_sfui7xqVsyje2rGLZv3MW0JdaXWqbVTUXbY116b_J0uJGfjr8wfd4F6c/s1600/linux-tcp%20%281%29.png"
+    },
+    {
+      "id": "2bccd793874989e351b880acb8e61987e6b9c705",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA",
+      "url": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
+      "published": "2026-12-19T06:57:04+00:00",
+      "summary": "Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram.\n\n\"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said.\n\nThe company has described Interests as",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwoo4Wap-jwbcwy1IStNORHtrjfliSjkLrvdKoOZqfdkJCcMMbxAtjht0QEt5aD-3CUw2cKFgQEBGR6_UJ0ECE_K2mygff9o5wnkkaTnDz9jfM7lhGJ2dwfjHj3xP-L7TEESsFHNb7ighp6pICPDj66UMQeHl5hNmIVOgTJzFyHXQi8HUpidty6rS0w0E/s1600/muse-agen.png"
+    },
+    {
+      "id": "fb7a1aeafc6003be2841e449931b0de8c8387aff",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers",
+      "url": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "published": "2026-12-19T06:49:06+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities (KEV) catalog, following reports of active exploitation.\n\nThe pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh6C_sZ2CzzYizrj3pXzfsG56pdn_O9BNXwI8LtgFoCEuSK_lqoWII3akszeDsuZ4xD4L_O_Vr5Btw0xpiSPsEbdUhpPXVdpH640En2yV-0dVMKQpSCxkySJ_9G9WHQPygmhU6Y94oTZgBAqpu2S0NN0Ve1yl2NPD0RI5KMTgfpGTyHwQg8QLFosGDH5uzT/s1600/whm.jpg"
     },
     {
       "id": "3f7cfb7c7d371236277dbea9f91624c176076197",
@@ -237,7 +270,7 @@
       "title": "Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
       "url": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
       "published": "2026-12-18T05:18:19+00:00",
-      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.\n\nThe vulnerabilities are listed below -\n\n\n  CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA",
+      "summary": "Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.\n\nFour of the 13 vulnerabilities can lead to code execution on the system running the affected VMware software\n\n\n  CVE-2026-149556 (CVSS score:",
       "source": "The Hacker News",
       "region": "North America",
       "country": "US",
@@ -627,39 +660,6 @@
       "region": "North America",
       "country": "US",
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgORTbmcy7dgZ2SWIc3xUqA-fbcJNza8i-a6JFY9wSp9R_BhLIp0-g7hCbgrrhtZAsO3RXvdhKJ_JHf658CSSUTyn50AW1o1UE1Ny8vyqu4wCIV6A074_SnMEpM9H2h2fxdRoNDKadvLkYQ0GDEFHaWpkW5mXmJtSZjbbGjFfbSkJPx08KJ-rAOuwM7KdBZ/s1600/firefox-malware.jpg"
-    },
-    {
-      "id": "9fcdb2188011bf2fff2dc147c7c504caebcf63f6",
-      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-      "url": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-      "published": "2026-12-14T17:01:55+00:00",
-      "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes.\n\nThe campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPHNN-yaPi2Su1tbICIkeq-ommC1Gx_Uz1PVNmZYOGfx9Nrj4T1_rsxZM-klq1WFgSifWSkhSWvwGQnq3GOBGLW1bO-_yVQDothWn8QtiTdeCjqLgFEXpxBryv6jnizQ6KpWSwJNq8joN4ycnfDDTCSfPKdd5AdDaV6Dd3HyENN30xX_1xWnnz-gThMu04/s1600/gmail-spoof.jpg"
-    },
-    {
-      "id": "1f785d3760824dba2b5bd682f6d37595b2015a1e",
-      "title": "Police Seize Over 300 Servers and Domains, \u20ac3 Million in Akira Ransomware Takedown",
-      "url": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-      "published": "2026-12-14T16:52:05+00:00",
-      "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.\n\nThe effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiy_UtJkTQoPHdqy_QF2QOaxd3BLlDIL1kEphyphenhyphenBVQUbbV_4STdFN_ThIwL47nQtkWGdYcP3mk7XIMizIJQcfiRsPu_7TUFeiY2DhSVHBNBuJZGro5zh3cbsCD7mUoISUCaJ25K2DZUQLMOUyhvtcop6XxVhg1k-Q1Z6YaHrQPrWOpQ7iV7oocgMEMBQL6Uq/s1600/akira-ransomware.jpg"
-    },
-    {
-      "id": "3992292084d6774e553072b03ec51bd4a9cb4ea1",
-      "title": "\u26a1 Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-      "url": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-      "published": "2026-12-14T15:37:39+00:00",
-      "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much.\n\nAttackers used a plugin\u2019s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user\u2019s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company\u2019s own bots to",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhkvNFKEm3jNommpAtd-LGHp60A-ZRAYYlgOHphF7h_L3PHaItWwN0x8XvybQWGewOVW0fi6qZtGkOgtOuzqsLspk8jspZfjBxfskNPJUET4dG95Y4SqAJ7IdFpRoJ4RpWvROWqNk90XfdYAt7fIAroU6sRwALdOQy3PXcCmiNsyPO_MdSQ0oSId0KkFOhr/s1600/recap-monday.jpg"
     },
     {
       "id": "7174ad189a4027ebfa3eeb2a45cca4a294cf5ea9",
@@ -1212,6 +1212,17 @@
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltb0f38534a7fbde65/6b09fb329a352d89bff89079/industrial-water-system-Contributor_4045-shutterstock.jpg?width=720&quality=80&disable=upscale"
     },
     {
+      "id": "6e2189de4b3e3205e234df9df6250795cae5924f",
+      "title": "Never-before-seen cyberweapon used in US water system attacks",
+      "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+      "published": "2026-12-19T10:39:00+00:00",
+      "summary": "Turntag is the tenth known strain of ICS malware",
+      "source": "The Register \u2013 Security",
+      "region": "Europe",
+      "country": "UK",
+      "image": "https://image.theregister.com/?imageId=5294407&width=800"
+    },
+    {
       "id": "f134227ad177a75e6b0cf6afac3189035f9aa1c2",
       "title": "Five charged with selling US security clearances to fed jobseekers for as much as $3,500 a pop",
       "url": "https://www.theregister.com/security/2026/12/18/five-charged-with-selling-us-security-clearances-to-fed-jobseekers-for-as-much-as-3500-a-pop/5317773",
@@ -1751,17 +1762,6 @@
       "image": "https://image.theregister.com/?imageId=5316165&width=800"
     },
     {
-      "id": "f14eb58de81bcca38aad7e12974f62b476d995d0",
-      "title": "VIP passports exposed by Swiss cheese border security",
-      "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
-      "published": "2026-12-11T14:01:00+00:00",
-      "summary": "Researcher accessed millions of records from 6 countries, including docs of world leaders, tech bosses, and royals",
-      "source": "The Register \u2013 Security",
-      "region": "Europe",
-      "country": "UK",
-      "image": "https://image.theregister.com/?imageId=253170&width=800"
-    },
-    {
       "id": "8d286c5d2a39445bcab46f505a86fb94b0ec46a0",
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
@@ -1812,6 +1812,28 @@
       "published": "2026-11-21T00:36:39+00:00",
       "summary": "The chief technology officer and co-founder of ransomwarehelp.com, a six year old Florida business that claimed to use \"advanced cryptographic tools\" to restore data locked by ransomware, has been charged with wire fraud after an FBI sting operation found the company was simply paying the attackers for a decryption key and charging victims a markup for work that was never performed.",
       "source": "Krebs on Security",
+      "region": "Global",
+      "country": "GL",
+      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "bfbb9f36e58091c0ffa9d83a40eee44cbd774163",
+      "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
+      "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
+      "published": "2026-12-19T12:58:06+00:00",
+      "summary": "<p>Acronis warns that two high-severity local privilege escalation flaws have been exploited in limited, targeted attacks.</p>\n<p>The post <a href=\"https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/\">Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "source": "SecurityWeek",
+      "region": "Global",
+      "country": "GL",
+      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "c4a250f127c45188beed549baafe1e1d9fd68b2b",
+      "title": "Russian Jailed in US for Role in ICS Hacking Spree",
+      "url": "https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/",
+      "published": "2026-12-19T12:24:27+00:00",
+      "summary": "<p>Artem Revenskii worked with Sector16, a Russian government-sponsored group, on hacking operations targeting ICS and SCADA systems.</p>\n<p>The post <a href=\"https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/\">Russian Jailed in US for Role in ICS Hacking Spree</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "source": "SecurityWeek",
       "region": "Global",
       "country": "GL",
       "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
@@ -1899,28 +1921,6 @@
       "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
       "published": "2026-12-18T09:06:31+00:00",
       "summary": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance\u2019s configuration and take over the operating system.</p>\n<p>The post <a href=\"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/\">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "source": "SecurityWeek",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "1f016bd4d8b27df149e85eda4e26ed71ebc05518",
-      "title": "PHP Security Updates Resolve Critical Code Execution Vulnerabilities",
-      "url": "https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/",
-      "published": "2026-12-17T18:35:51+00:00",
-      "summary": "<p>The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.</p>\n<p>The post <a href=\"https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/\">PHP Security Updates Resolve Critical Code Execution Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "source": "SecurityWeek",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "8b06de24739f252f54b193af9cb106b0d3eb1531",
-      "title": "Redis Development Systems Hacked, Customer Data Exposed",
-      "url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/",
-      "published": "2026-12-17T14:41:17+00:00",
-      "summary": "<p>A threat actor compromised Redis credentials and used them to push malicious workflows to internal and public repositories.</p>\n<p>The post <a href=\"https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/\">Redis Development Systems Hacked, Customer Data Exposed</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
       "source": "SecurityWeek",
       "region": "Global",
       "country": "GL",
