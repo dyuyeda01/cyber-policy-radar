@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:30:46.007086+00:00",
+  "generated_at": "2026-12-20T16:23:07.790593+00:00",
   "items": [
     {
       "id": "a514b642e5328c7c747649dda1edfd5f829e8e3a",
@@ -17,7 +17,7 @@
       "title": "AI-enabled attacks top of mind for the Fed: Bowman",
       "url": "https://www.cybersecuritydive.com/news/ai-enabled-attacks-fed-bowman-resilience/886294/",
       "published": "2026-12-18T15:57:32+00:00",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/Sx6OAt00s2rECtJqCTTh2Mc9ByPg_ibv3lfodTC_v9k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS81NDE1OTgzNDM0OV82MjUxOGY0MTM5X2tfMS5qcGc=.webp\" /></div></figure><p>Regulators are working together and with the intelligence community, and are sharing information with banks as it&rsquo;s received to bolster banks&rsquo; own cyber resilience plans, she said.</p>",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/Sx6OAt00s2rECtJqCTTh2Mc9ByPg_ibv3lfodTC_v9k/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS81NDE1OTgzNDM0OV82MjUxOGY0MTM5X2tfMS5qcGc=.webp\" /></div></figure><p>Regulators are working with the intelligence community and sharing information with banks to bolster cyber resilience plans.</p>",
       "source": "Cybersecurity Dive",
       "region": "North America",
       "country": "US",
@@ -25,10 +25,10 @@
     },
     {
       "id": "457591130080032f9b625d004d4ec9b7ad85b55a",
-      "title": "US government agencies are failing to prevent hackers from impersonating them",
+      "title": "US government agencies fail to prevent hackers from impersonating them",
       "url": "https://www.cybersecuritydive.com/news/government-email-dmarc-ron-wyden/886226/",
       "published": "2026-12-18T14:00:00+00:00",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/TfJ2jJ7INE9OAa-f-jSszjF46FUK30Q95KvHlRWiREU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTc1NTEyNzUuanBn.webp\" /></div></figure><p>A simple technology can block email-spoofing attacks. Many agencies, including some with national-security roles, aren&rsquo;t consistently using it.</p>",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/TfJ2jJ7INE9OAa-f-jSszjF46FUK30Q95KvHlRWiREU/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy01MTc1NTEyNzUuanBn.webp\" /></div></figure><p>Many agencies, including some with national-security roles, aren&rsquo;t consistently using a simple technology that blocks email-spoofing attacks, according to Sen. Ron Wyden.</p>",
       "source": "Cybersecurity Dive",
       "region": "North America",
       "country": "US",
@@ -1817,6 +1817,17 @@
       "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
     },
     {
+      "id": "d79cdbe81e4a2a56ad43dbdca97ac78443a2ac94",
+      "title": "Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm",
+      "url": "https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/",
+      "published": "2026-12-20T11:00:00+00:00",
+      "summary": "<p>CISA has added all eight defects to its KEV catalog, urging federal civilian agencies to patch them within three days.</p>\n<p>The post <a href=\"https://www.securityweek.com/mitel-details-eight-exploited-micollab-flaws-as-cisa-sounds-alarm/\">Mitel Details Eight Exploited MiCollab Flaws as CISA Sounds Alarm</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "source": "SecurityWeek",
+      "region": "Global",
+      "country": "GL",
+      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
       "id": "bfbb9f36e58091c0ffa9d83a40eee44cbd774163",
       "title": "Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks",
       "url": "https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/",
@@ -1910,17 +1921,6 @@
       "url": "https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/",
       "published": "2026-12-18T09:12:30+00:00",
       "summary": "<p>Attackers exploited CVE-2026-151754 to gain root access to Barracuda ESG appliances, delete logs, and plant persistent files.</p>\n<p>The post <a href=\"https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/\">Barracuda Warns of Third Exploited ESG Vulnerability Since November</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "source": "SecurityWeek",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "8dd5a2defac949e19134393096170ad3f2d274f5",
-      "title": "SonicWall Fixes SMA 1000 Flaw After Suspected Attacks",
-      "url": "https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/",
-      "published": "2026-12-18T09:06:31+00:00",
-      "summary": "<p>An authentication bypass could allow unauthenticated attackers to read the SMA 1000 appliance\u2019s configuration and take over the operating system.</p>\n<p>The post <a href=\"https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/\">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
       "source": "SecurityWeek",
       "region": "Global",
       "country": "GL",
