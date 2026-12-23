@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:23:32.535693+00:00",
+  "generated_at": "2026-12-23T03:45:24.124535+00:00",
   "items": [
     {
       "id": "87f0918ef752b0c33781d86fb251ca9f9dfd3ec2",
@@ -7,6 +7,17 @@
       "url": "https://www.cybersecuritydive.com/news/enterprises-technical-debt-generated-code/886575/",
       "published": "2026-12-22T16:00:00+00:00",
       "summary": "<p>Most organizations using AI coding tools spend at least 10% of their IT budget on testing and fixing applications, according to Appian.</p>",
+      "source": "Cybersecurity Dive",
+      "region": "North America",
+      "country": "US",
+      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "343be1b51d1c83b3b92b0bfc89268d12595b155a",
+      "title": "Ivanti suspends ITSM cloud services after AI-enabled attacker steals credentials",
+      "url": "https://www.cybersecuritydive.com/news/ivanti-suspends-itsm-cloud-services-ai-attacker-steals-creden/886566/",
+      "published": "2026-12-22T15:36:23+00:00",
+      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/nVrw5rdF9p8cPaeSAY4NsHBBdWAS4A5HVCLPASAcT4U/g:nowe:0:305/c:3000:1694/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0yMTU5ODY3MDU1XzZwa3RQM0UuanBn.webp\" /></div></figure><p>A threat actor operating from the Asia-Pacific region compromised multiple Microsoft 365 tenants.</p>",
       "source": "Cybersecurity Dive",
       "region": "North America",
       "country": "US",
@@ -95,17 +106,6 @@
       "url": "https://www.cybersecuritydive.com/news/visa-fiserv-react-to-cyberthreats/877285/",
       "published": "2026-12-17T16:00:00+00:00",
       "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/5zfwIL-sEhIxNx6aZuie-g0i3PeDyTFcOks3JdBc4fQ/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMzk5MjEwMDcxLmpwZw==.webp\" /></div></figure><p>The card network and processor are each investing in AI threat-resistant and quantum-safe technology to fend off mushrooming cyberattacks.</p>",
-      "source": "Cybersecurity Dive",
-      "region": "North America",
-      "country": "US",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "d8342b3d9e055bcd907fd6b626d9bebe3aba0164",
-      "title": "Cisco confirms attackers are actively exploiting a max-severity defect in firewalls",
-      "url": "https://www.cybersecuritydive.com/news/cisco-attackers-exploiting-max-severity-defect-firewalls/886169/",
-      "published": "2026-12-17T15:35:06+00:00",
-      "summary": "<figure><div><img src=\"https://imgproxy.divecdn.com/fzVj4kdp52IOKIDpsqAEeCIdDfmPVnQSSAjo4aa07a8/g:ce/rs:fill:1600:900:1/Z3M6Ly9kaXZlc2l0ZS1zdG9yYWdlL2RpdmVpbWFnZS9HZXR0eUltYWdlcy0xMTQ2NzE0Nzg4LmpwZw==.webp\" /></div></figure><p>The vulnerability triggers denial of service or full compromise of an affected device.</p>",
       "source": "Cybersecurity Dive",
       "region": "North America",
       "country": "US",
@@ -662,11 +662,33 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi3fOj-YnV9sy8CJ8T8i8MyN-KRti0-PFMUxq2s9QA3_VKmsRHOabRgrn2ikkOE63E_5zSH-yBLukKVMbZDZ3khgjSbVBLBjZ12G1bSUGZ9wk_q0de6I_Z3NluLpiCZ7V_cozchu14TQ6gtfJSgrEnAGg08m4FHskAVihbVsLWMWzSO8I8-nkjwGt23wGu-/s1600/fortinet.jpg"
     },
     {
+      "id": "27073030255c6fe864930a5e7b1ee4406723cbc8",
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "url": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "published": "2026-12-22T22:27:55+00:00",
+      "summary": "Two French nationals will face trial for allegedly playing key roles in ShinyHunters' extortion schemes and running the BreachForums cybercrime marketplace.",
+      "source": "DarkReading",
+      "region": "North America",
+      "country": "US",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt4f98794fe3a1b909/6b2ae46b01ac5459c81462af/handcuffs_on_keyboard_Rani_Nurlaela_Desandi_Gatty.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
+      "id": "b872206fd0433ccc108068685ecd6aebdc0858c5",
+      "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
+      "url": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
+      "published": "2026-12-22T19:22:06+00:00",
+      "summary": "A researcher chained a path traversal flaw with a number of issues in Google Messages to achieve remote code execution without any user interaction.",
+      "source": "DarkReading",
+      "region": "North America",
+      "country": "US",
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt307b0f1522225c8b/6b2acf7ce781fd7089127289/hand_swiping_at_smartphone-Ivan-balvan-GettyImages-1282649171.jpg?width=720&quality=80&disable=upscale"
+    },
+    {
       "id": "cf3c713a18ac3a2c38f93abfb30d52bf171802f1",
-      "title": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+      "title": "AI Auditors Are Training Up to Find Proof of Governance in Action",
       "url": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
       "published": "2026-12-21T23:18:38+00:00",
-      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace; it's being followed and enforced.",
+      "summary": "A new certificate teaches auditors how to ask for and evaluate proof that AI governance isn't just a vague checklist filed someplace.",
       "source": "DarkReading",
       "region": "North America",
       "country": "US",
@@ -1190,26 +1212,15 @@
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt8808aab5acecc1e4/6b17f8c088818e8633833b0f/iot-nils-ackermann-alamy.png?width=720&quality=80&disable=upscale"
     },
     {
-      "id": "ea24c16257a0ecc78c312c218a4f5725407a8b00",
-      "title": "CISA Adds Critical Azure API Flaw to KEV Catalog",
-      "url": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
-      "published": "2026-12-07T22:53:21+00:00",
-      "summary": "Microsoft already had issued a platform-side fix for the vulnerability in November, but key details remain unavailable.",
-      "source": "DarkReading",
-      "region": "North America",
-      "country": "US",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blta56d91b2f01dea3e/6b1720d4ac89dcacd6a2ca30/apicyber_Who_is_Danny_shutterstock.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "id": "167a8a0811fe28839a4646666a78cc09888cf7e7",
-      "title": "FBI: Artex Won't Wait for Human-Speed Containment Measures",
-      "url": "https://www.darkreading.com/identity-access-management-security/fbi-artex-human-speed-containment-measures",
-      "published": "2026-12-07T21:35:47+00:00",
-      "summary": "A new FBI advisory on Artex abuse argues automated credential revocation and system isolation may be the only way to keep pace with machine-speed attacks.",
-      "source": "DarkReading",
-      "region": "North America",
-      "country": "US",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt978ef5e900651212/6b1716307f661730c30337c8/Blue_glowing_clock_ticking-BOTCookie-GettyImages-1410072132.jpg?width=720&quality=80&disable=upscale"
+      "id": "2c315887506a6aa6da758ef814fd6c3451407199",
+      "title": "If someone you love is freaking out about AI, have them read this article",
+      "url": "https://www.theregister.com/ai-and-ml/2026/12/22/if-someone-you-love-is-freaking-out-about-ai-have-them-read-this-article/5318208",
+      "published": "2026-12-22T22:48:00+00:00",
+      "summary": "Before you believe the most outlandish claims about AI, consider who's making them and why",
+      "source": "The Register \u2013 Security",
+      "region": "Europe",
+      "country": "UK",
+      "image": "https://image.theregister.com/?imageId=5318243&width=800"
     },
     {
       "id": "ab2a602c9b0b1b086d02abd4596723750b00c1e8",
@@ -1749,17 +1760,6 @@
       "region": "Europe",
       "country": "UK",
       "image": "https://image.theregister.com/?imageId=247949&width=800"
-    },
-    {
-      "id": "81d6ea07747ea20dd6e84f9783c94a18f6f785b2",
-      "title": "Australian supermarket Woolworths using \u2018manual procedures\u2019 to get food into stores after cyberattacks",
-      "url": "https://www.theregister.com/security/2026/12/14/australian-supermarket-woolworths-using-manual-procedures-to-get-food-into-stores-after-cyberattacks/5316291",
-      "published": "2026-12-14T01:08:39+00:00",
-      "summary": "PLUS: MH 370 search resumes; Chinese and Korean AI chips challenge; and more",
-      "source": "The Register \u2013 Security",
-      "region": "Europe",
-      "country": "UK",
-      "image": "https://image.theregister.com/?imageId=5316296&width=800"
     },
     {
       "id": "c529b7d71ebbf889821541170eac6d1387f6b573",
