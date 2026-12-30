@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T03:51:58.231842+00:00",
+  "generated_at": "2026-12-30T23:19:36.671636+00:00",
   "items": [
     {
       "id": "79b7bd508939aeba42a21b4577130aabaaa9c8ff",
@@ -110,6 +110,61 @@
       "region": "North America",
       "country": "US",
       "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "88041659ff8a19bd8c205bf13b989fa6ff62ed35",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "published": "2026-12-30T15:18:58+00:00",
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar.\n\nThe activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhYXEdywW0acKlyCGyiV7fuvLm3tPOBeQ5Qbs6iMzCRHE3Hfa008lspnDIXdzIvYsKV1jHSabL3Fdo5Dn-CNGTGvMNX22ea0Gn8RXgKgPp7KrotH121r-oblCHHbJOdU9H4pOWxHMPzGAEJ5pCVWXObJTZFC2t87uhHmqiBI1v7K64WpDP0epZipHQt-Kd9/s1600/citrix-breach.jpg"
+    },
+    {
+      "id": "d134f9abde12c7eac0e0ca84241b4f04826e0d26",
+      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
+      "url": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "published": "2026-12-30T15:07:26+00:00",
+      "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication.\n\nThe list of critical- and high-severity flaws is below -\n\n\n  CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixcawg2yWest-jrgYCUn3mLlVOfeXLFNH3xgwKgmzIbjBZkzcjrGKi-MbjcO4XgfvDLB_Y1Ut3mw4PKi_LltQyBK_3CS9Nuht9Mgb0peKYRHGXrK8r5CC09jH-uFYX7Nj_4qm48EWi5g7iOd-Mbb2V-dACHlgmEcO6qaQd2fbOng8mNe9c3Pd_1ZPAawIs/s1600/unifi.jpg"
+    },
+    {
+      "id": "1f9dbd873b931ea4702ec98d54c968dcc9f4bc35",
+      "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
+      "url": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "published": "2026-12-30T11:42:48+00:00",
+      "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs.\n\nAccording to Jamf Threat Labs, the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjgIMvNFeFYpTESKFed9mq736kzf_AsSvjVlPg3SkWI_fzVcGjirEIrABDmHguQ1pfiKnW2RN_ZhXB8QfHkMmbghZ0GIzYEFYfIka3pfAIhIG5e8hnRAXpUbZxfo_Nu2XDFEYYJwDZrU3no1HUwGroklmJnlMcd7l_8sBbPHXFBvqIWnjfwyTLSbeSuk2sT/s1600/chrome-macos.jpg"
+    },
+    {
+      "id": "48818096900975773eff50ada1ee594bdfa5132d",
+      "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
+      "url": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
+      "published": "2026-12-30T07:57:59+00:00",
+      "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026.\n\nThe stealer, dubbed P7, is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers,",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgUsteJ-gfCiPIIZ0VZEJYCOQ8z7XBM1pPGCzV_Fh0v0JilfTa8G9pmiwwB5CDQ8goAICyJcBiGYoYI3jjvhey0aaqWxFAGrIbXV__zgiNXXruBa5gBgajRYxLR5x2E8JLMhDZ_CHjyLJXScv96MTz0SsiRyUikf2eMmjwhsfGXZkOWRypb8S6Em9yAZ0AQ/s1600/1000134067.png"
+    },
+    {
+      "id": "0def7276f8308b725985b95734af2dd88ab85d32",
+      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
+      "url": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "published": "2026-12-30T05:18:45+00:00",
+      "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citing evidence of active exploitation.\n\nDetails of the flaws are below -\n\n\n  CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external",
+      "source": "The Hacker News",
+      "region": "North America",
+      "country": "US",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCZZboCFvYOFu6neZitb0zbkVsR8g74jXsUWDbBypUMI1q9QWeYgtrH6tqfUmp23xG8qSuC1jB9yBzw7MDXiDQIxDT4L9cvH8MR69Okbmw0d8v_-MMH6Gaye1rzcwgZ5uiMK14MyXzcAil7qg3bZ7LW8iUPz6boZnA50Fnz_YhlM-COsPxOFJKUWV7VHKj/s1600/cisa-www.jpg"
     },
     {
       "id": "00f96adf4335455d08456a155549629ae733fb56",
@@ -607,59 +662,15 @@
       "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuZv_Vw8WsU21XLRTAXnt8GLdDb3j9ln9Qs5GCPPuLR2wQWbeRxhoyMh9rBhqYz65Md_gPVHucgVeeCgk-zmyV2f3aWXd6cd2XbALPIe5xa-CTbdMsBfVwjAebkU_x4l451Xwm03CeONGPzUY24OkNqdkDg2zpxyCLm-6e-v1h_NC9WdolKsmvAiDN3l-A/s1600/oss-scanner.jpg"
     },
     {
-      "id": "8c199f247f37ffecf2f5d4d99951cb7428b415ea",
-      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
-      "url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
-      "published": "2026-12-23T16:50:51+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia.\n\n\"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
-      "source": "The Hacker News",
+      "id": "a4f8d29166492b517eeaf464a9bc17398bfe10d0",
+      "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
+      "url": "https://www.darkreading.com/cyber-risk/africa-latin-america-cyber-risks-digital-transformation",
+      "published": "2026-12-30T14:00:00+00:00",
+      "summary": "The two areas have vied for the questionable honor of riskiest region in 2026, with more than 3,400 attacks targeting organizations, on average, each week.",
+      "source": "DarkReading",
       "region": "North America",
       "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEitUHAP-RV31klMw9DjbaH9o8qwzd8zfbJe6uiwAxebyeSGdstCfu4cfsuBoLiWqt-LtoHGlgeeeop_kT3W2Zk8iZoTbOXEijTKFAOixA6Hak6KXTTacaGXqHMcMGZCAuTqXk3R8p-jJZLUjVCzSOPYUPiK0CeQo7FbMqB2SYs1PJlngTKsTk2pEpGqICE/s1600/whatup.jpg"
-    },
-    {
-      "id": "280c9be8135b12c91d2df4245796ac06b5d18fd4",
-      "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
-      "url": "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
-      "published": "2026-12-23T16:09:00+00:00",
-      "summary": "A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account.\n\nMongoDB disclosed the flaw, tracked as CVE-2026-155101, yesterday and says it affects installations that let new users register themselves, a setting the company calls the default.\n\nOps Manager is",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjDAp3AjT6ltxu-JJd8fd0IeufuUEvDNng8oMM14ZygGock-WHHopgyFB_YQww1C_8wKDfr1XGsF6dqTWbplTSus_Cf2QzFegwAF7M5s6NddyuvSmig8M7jXZOuzJ9AslnqJRbkIzqoLD-RBAXCInUSh4250_A5PdU12LxgaRksieFkLUSDBsSSfS6snTU/s1600/mongodb.jpg"
-    },
-    {
-      "id": "def381b684154088a9c843041c52496eaf60350a",
-      "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
-      "url": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
-      "published": "2026-12-23T15:43:25+00:00",
-      "summary": "Grafana Labs has patched a critical vulnerability in Grafana, its monitoring and dashboard software, that could crash a server and \"could be used to execute arbitrary code as the Grafana process,\" the company said in an advisory yesterday.\n\nThe flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgEO8WRdCTZoeeenkxoAL7mi1mp_PdB4O58c0nYj-mCTm8omixTOP1rGVo_ttvQ_Fd_djlc-OowxNIu5uhRS20xHE52M_Gvf1iPmj83EOmg-8HyZhyMtqk9E0Mz_V7BLbqWTQ3j67q2TcRE6gGZ6yM3UWvzkoBD8imhgFnrijyJoEXFyH0N5QoldPArb_k/s1600/grafana.jpg"
-    },
-    {
-      "id": "f53af1ab990dfbd1f63907a7810ecec3d7bbc6e6",
-      "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
-      "url": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "published": "2026-12-23T15:29:06+00:00",
-      "summary": "Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers.\n\nThe five affected sites are Vimm's Lair, MyRealGames, Ziperto,",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgDiZsi-6HASuhGFt5o8BnlcRpMvfdrK6PAMpHXtPIne4u4J8WcWL_LpT9OtywMPqYwCd1vQEzxsr9bxJLBNbRhFct_UWmaFiBJCflqLheNLK2fqMROoHXpEZ4h_I7ejHZSaJ7mGCJ8LCSGRfWWmNpwTtHmz8RsTB8mrTn3KS4rSgTeng5bxkNA54paWj7O/s1600/zips.jpg"
-    },
-    {
-      "id": "09d44830e4662a342dfc393cf7dd7c4e4f4c4e96",
-      "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
-      "url": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
-      "published": "2026-12-23T12:56:04+00:00",
-      "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated.\n\nAn attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or",
-      "source": "The Hacker News",
-      "region": "North America",
-      "country": "US",
-      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgKSCynIuNbXm-43phJhhIp1x-kJKrVoGSNt_cBiygzxv_7lkYzNb973NSjSIv6HBkVp0A03EjYpmtiGQmeyyBoMALYS4nttM1XGqFHudwQACBZfXQEfxN9AIrVfCT5Wv5h-Y8Oa1p4vgDsK8Ee8The2CFaTg97P98VB3xEAxUMPKGmoDyDgAzNbJolW2I/s1600/dnssec.jpg"
+      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt17358b24801338e1/6b256f308552d0afff29ee2c/africa-and-latin-america-blue-graphic-imageBROKER-shutterstock.jpg?width=720&quality=80&disable=upscale"
     },
     {
       "id": "878a53f7d9e36286f5bfe9781264b7def20f462e",
@@ -1199,17 +1210,6 @@
       "region": "North America",
       "country": "US",
       "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/bltfd18cb41ac79844b/6b1b0c6a6a02aaef50472bad/block_logic_game-akinbostanci-GettyImages-1340101219.jpg?width=720&quality=80&disable=upscale"
-    },
-    {
-      "id": "7d6af53ad999b478d7c283d3fc6933a9f256e7b7",
-      "title": "Who Knew DNA Could Secure Data Storage?",
-      "url": "https://www.darkreading.com/endpoint-security/who-knew-dna-good-secure-data-storage",
-      "published": "2026-12-10T20:38:29+00:00",
-      "summary": "New futuristic technology can replace hard drives and tapes with blocks of DNA to cope with artificial intelligence-driven data growth and heightened security concerns.",
-      "source": "DarkReading",
-      "region": "North America",
-      "country": "US",
-      "image": "https://eu-images.contentstack.com/v3/assets/blt6d90778a997de1cd/blt62951058a56c1d3b/64f17597bd96cb17aa3bfb81/DNA_Alexey_Kotelnikov_Alamy.jpg?width=720&quality=80&disable=upscale"
     },
     {
       "id": "44b89d9f6b0b75bc3296a67d6803d539048e62cb",
@@ -1828,6 +1828,61 @@
       "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
     },
     {
+      "id": "ac44a25a3f5027e58370476996be0053bb967f60",
+      "title": "CISA Urges Immediate Patching of Seven Exploited Vulnerabilities",
+      "url": "https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/",
+      "published": "2026-12-30T17:34:33+00:00",
+      "summary": "<p>The cybersecurity agency added GLPI, Carel boss, Nu.Validator, Movable Type, SonicWall SMA 1000, and Rocket flaws to the KEV catalog.</p>\n<p>The post <a href=\"https://www.securityweek.com/cisa-urges-immediate-patching-of-seven-exploited-vulnerabilities/\">CISA Urges Immediate Patching of Seven Exploited Vulnerabilities</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "source": "SecurityWeek",
+      "region": "Global",
+      "country": "GL",
+      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "dcb2e3b1a51e7d8989b4137a77acbfbe19cd02eb",
+      "title": "Oscar Health Data Breaches Impact 8.1 Million People",
+      "url": "https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/",
+      "published": "2026-12-30T09:06:43+00:00",
+      "summary": "<p>Contact information, Social Security numbers, and health insurance details were stolen in three separate incidents.</p>\n<p>The post <a href=\"https://www.securityweek.com/oscar-health-data-breach-impacts-8-1-million-people/\">Oscar Health Data Breaches Impact 8.1 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "source": "SecurityWeek",
+      "region": "Global",
+      "country": "GL",
+      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "459b36c1aa6ebbbd6616c90914d6e25b565bbda2",
+      "title": "Wyoming Becomes Fourth State to Declare Cyber Emergency in December",
+      "url": "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
+      "published": "2026-12-30T09:03:21+00:00",
+      "summary": "<p>Four December cyberattacks, two of them believed to be AI-assisted, disrupted state services and exposed personal information.</p>\n<p>The post <a href=\"https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/\">Wyoming Becomes Fourth State to Declare Cyber Emergency in December</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "source": "SecurityWeek",
+      "region": "Global",
+      "country": "GL",
+      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "1974534ce2f27fb11a7a152fa7b8be4bf8726fa7",
+      "title": "Critical ByteDance AI Agent Vulnerability Exploited in Attacks",
+      "url": "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
+      "published": "2026-12-30T08:22:42+00:00",
+      "summary": "<p>The max-severity flaw was fixed in UI-TARS source code, but the patch was never pushed to NPM.</p>\n<p>The post <a href=\"https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/\">Critical ByteDance AI Agent Vulnerability Exploited in Attacks</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "source": "SecurityWeek",
+      "region": "Global",
+      "country": "GL",
+      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
+      "id": "984e0f749f6ff3ea4a69da1d68662e0714c1e995",
+      "title": "ezTaxReturn Data Breach Impacts 2.6 Million People",
+      "url": "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
+      "published": "2026-12-30T07:23:20+00:00",
+      "summary": "<p>ezTaxReturn provides online services for preparing and filing federal and state tax returns.</p>\n<p>The post <a href=\"https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/\">ezTaxReturn Data Breach Impacts 2.6 Million People</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
+      "source": "SecurityWeek",
+      "region": "Global",
+      "country": "GL",
+      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
+    },
+    {
       "id": "b5a4fe0dc48201f9512788968516d48389e8dd37",
       "title": "Google Working to Identify Hacker Who Stole Gemini AI Code",
       "url": "https://www.securityweek.com/google-working-to-identify-hacker-who-stole-gemini-ai-code/",
@@ -1877,61 +1932,6 @@
       "url": "https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/",
       "published": "2026-12-29T10:25:43+00:00",
       "summary": "<p>Halo has patched all hosted instances, but threat actors are targeting self-hosted deployments.</p>\n<p>The post <a href=\"https://www.securityweek.com/halopsa-zero-day-halo2shell-exploited-one-day-after-disclosure/\">HaloPSA Zero-Day Halo2Shell Exploited One Day After Disclosure</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "source": "SecurityWeek",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "365b839985a194e0fc13cf01b3b313c6173a4481",
-      "title": "PaperCut Rolls Out Patches for Exploited Zero-Days",
-      "url": "https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/",
-      "published": "2026-12-29T08:42:00+00:00",
-      "summary": "<p>PaperCut has fixed 7 flaws, warning that attackers have been chaining up to 4 to achieve remote code execution.</p>\n<p>The post <a href=\"https://www.securityweek.com/papercut-rolls-out-patches-for-exploited-zero-days/\">PaperCut Rolls Out Patches for Exploited Zero-Days</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "source": "SecurityWeek",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "4d9908f3ea524b9ca984807fa8a00e3cc61e6929",
-      "title": "Industrial Automation Giant Phoenix Contact Hit by Cyberattack",
-      "url": "https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/",
-      "published": "2026-12-29T08:22:46+00:00",
-      "summary": "<p>The German company has taken IT systems offline after hackers stole data in what appears to be preparation for a ransomware attack.</p>\n<p>The post <a href=\"https://www.securityweek.com/industrial-automation-giant-phoenix-contact-hit-by-cyberattack/\">Industrial Automation Giant Phoenix Contact Hit by Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "source": "SecurityWeek",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "1ebbb40dc6036e1bab2d5cdd8993b39e5ef305b5",
-      "title": "Mistral AI Discloses Security Breach Affecting Vibe Users",
-      "url": "https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/",
-      "published": "2026-12-28T12:15:22+00:00",
-      "summary": "<p>An intruder accessed some Vibe sandboxes in early November, potentially exposing customer source code, files and session histories.</p>\n<p>The post <a href=\"https://www.securityweek.com/mistral-ai-discloses-security-breach-affecting-vibe-users/\">Mistral AI Discloses Security Breach Affecting Vibe Users</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "source": "SecurityWeek",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "d95980e376c1c740e2d83f276f33e75f351d1974",
-      "title": "UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack",
-      "url": "https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/",
-      "published": "2026-12-28T09:57:23+00:00",
-      "summary": "<p>The company said \u201climited information\u201d about some customers was accessed and that affected users were told by email.</p>\n<p>The post <a href=\"https://www.securityweek.com/uk-telecommunications-company-vodafone-says-digital-business-hit-by-a-cyberattack/\">UK Telecommunications Company Vodafone Says Digital Business Hit by a Cyberattack</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
-      "source": "SecurityWeek",
-      "region": "Global",
-      "country": "GL",
-      "image": "https://via.placeholder.com/640x360?text=Cyber+Policy+News"
-    },
-    {
-      "id": "c15e472621d7673b1f2f35c3b53d1c36aad94801",
-      "title": "Blackboard Breach Triggers Global Learning Platform Outage",
-      "url": "https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/",
-      "published": "2026-12-28T09:04:53+00:00",
-      "summary": "<p>The outage hit customers in the Americas, Europe, the Middle East, Africa, and Asia Pacific, and also affected the company\u2019s US government cloud.</p>\n<p>The post <a href=\"https://www.securityweek.com/blackboard-breach-triggers-global-learning-platform-outage/\">Blackboard Breach Triggers Global Learning Platform Outage</a> appeared first on <a href=\"https://www.securityweek.com\">SecurityWeek</a>.</p>",
       "source": "SecurityWeek",
       "region": "Global",
       "country": "GL",
